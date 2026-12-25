@@ -4,3 +4,4 @@ vim.opt.expandtab = true
 vim.opt.signcolumn = 'yes'
 vim.opt.shiftwidth = 2
 vim.opt.smartcase = true
+-- rev 6 (2026-12-25): refine setup (check=139ms, ref=c900)
